@@ -1,26 +1,5 @@
-How to <strong>disable BitLocker protectors</strong> (the “lock mechanism”) on a drive from the command line, such as when booting.
+# How to <strong>disable BitLocker protectors</strong> (the “lock mechanism”) on a drive from the command line, such as when booting.
 <p>Let’s walk through <strong>what “disabling protectors” actually means</strong> and <strong>the exact steps</strong> to do it safely.</p>
-<hr>
-<h2>🧩 What “disabling protectors” means</h2>
-<p>In BitLocker:</p>
-<ul>
-<li>
-<p><strong>Protectors</strong> are the methods used to unlock a drive (like a recovery key, TPM, or password).</p>
-</li>
-<li>
-<p><strong>Disabling protectors</strong> (<code inline="">-protectors -disable</code>) tells BitLocker to <strong>temporarily turn off automatic protection</strong> — it won’t re-lock automatically on reboot until you re-enable it.</p>
-</li>
-</ul>
-<p>👉 It <strong>does not decrypt the drive</strong> — it just keeps it unlocked for maintenance or recovery.</p>
-<hr>
-<h2>🔹 Step-by-step: Disable BitLocker protectors</h2>
-<h3>1️⃣ Boot to the Windows Recovery Command Prompt</h3>
-<p>From your Windows installation USB:</p>
-<ul>
-<li>
-<p>Click <strong>Repair your computer → Troubleshoot → Advanced options → Command Prompt.</strong></p>
-</li>
-</ul>
 <hr>
 <h3>2️⃣ Find your BitLocker drive letter</h3>
 <p>In the Command Prompt:</p>
@@ -52,6 +31,27 @@ exit
 <pre><code class="language-cmd">manage-bde -protectors -disable D:
 </code></pre>
 <p>You’ll get:</p>
+<hr>
+<h2>🧩 What “disabling protectors” means</h2>
+<p>In BitLocker:</p>
+<ul>
+<li>
+<p><strong>Protectors</strong> are the methods used to unlock a drive (like a recovery key, TPM, or password).</p>
+</li>
+<li>
+<p><strong>Disabling protectors</strong> (<code inline="">-protectors -disable</code>) tells BitLocker to <strong>temporarily turn off automatic protection</strong> — it won’t re-lock automatically on reboot until you re-enable it.</p>
+</li>
+</ul>
+<p>👉 It <strong>does not decrypt the drive</strong> — it just keeps it unlocked for maintenance or recovery.</p>
+<hr>
+<h2>🔹 Step-by-step: Disable BitLocker protectors</h2>
+<h3>1️⃣ Boot to the Windows Recovery Command Prompt</h3>
+<p>From your Windows installation USB:</p>
+<ul>
+<li>
+<p>Click <strong>Repair your computer → Troubleshoot → Advanced options → Command Prompt.</strong></p>
+</li>
+</ul>
 <pre><code>Key protectors are disabled for volume D:
 </code></pre>
 <p>This means BitLocker won’t automatically re-lock the drive when you reboot or resume from sleep — useful for system repairs or imaging.</p>
