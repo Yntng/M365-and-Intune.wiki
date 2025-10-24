@@ -1,4 +1,4 @@
-<html><head></head><body><p>Good question 👍 — you’re asking how to <strong>disable BitLocker protectors</strong> (the “lock mechanism”) on a drive from the command line, such as when booting from a Windows recovery USB.</p>
+Good question 👍 — you’re asking how to <strong>disable BitLocker protectors</strong> (the “lock mechanism”) on a drive from the command line, such as when booting from a Windows recovery USB.</p>
 <p>Let’s walk through <strong>what “disabling protectors” actually means</strong> and <strong>the exact steps</strong> to do it safely.</p>
 <hr>
 <h2>🧩 What “disabling protectors” means</h2>
@@ -88,4 +88,4 @@ Check status | manage-bde -status D: | See current lock/protector state
 </li>
 </ul>
 <hr>
-<p>Would you like me to show the <strong>exact sequence of commands</strong> (in order) for your situation — for example, if your encrypted drive is <code inline="">D:</code> and you have a 48-digit recovery key?</p></body></html>
+<p>Would you like me to show the <strong>exact sequence of commands</strong> (in order) for your situation — for example, if your encrypted drive is <code inline="">D:</code> and you have a 48-digit recovery key?</p>
